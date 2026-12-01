@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La huida del laberinto · Jugar</title>
+    <meta name="description" content="Jugá online a La huida del laberinto: escapá del Minotauro saltando huesos.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=IM+Fell+English:ital@0;1&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pagina-juego">
+
+    <nav class="navbar navbar-expand-md sticky-top barra">
+        <div class="container">
+            <a class="navbar-brand pixel" href="index.html">La huida del laberinto</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="proceso.html">Proceso y equipo</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="jugar.html">Jugar</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero hero-chico text-center">
+        <div class="container">
+            <p class="pixel etiqueta">Escapá del Minotauro</p>
+            <h1>Jugar</h1>
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <section class="mb-5" id="juego-zona">
+            <h2 class="visually-hidden">El juego</h2>
+            <div class="marco-juego mx-auto">
+                <iframe src="juego/index.html" title="La huida del laberinto: videojuego en p5.js"
+                        loading="lazy" allow="autoplay"></iframe>
+            </div>
+            <p class="text-center mt-3 mb-0">
+                Hacé clic sobre el juego para que tome el teclado.
+                <a href="juego/index.html" target="_blank" rel="noopener noreferrer">Abrirlo en otra pestaña</a>.
+            </p>
+        </section>
+
+        <section id="controles">
+            <h2 class="mb-4 text-center">Controles</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-6 col-lg-3">
+                    <div class="tarjeta-piedra p-4 text-center h-100">
+                        <p class="mb-2"><kbd>→</kbd></p>
+                        <p class="mb-0">Avanzar</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="tarjeta-piedra p-4 text-center h-100">
+                        <p class="mb-2"><kbd>Enter</kbd></p>
+                        <p class="mb-0">Saltar los huesos</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="tarjeta-piedra p-4 text-center h-100">
+                        <p class="mb-2"><kbd>R</kbd></p>
+                        <p class="mb-0">Volver a jugar</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="tarjeta-piedra p-4 text-center h-100">
+                        <p class="mb-2 pixel etiqueta">15</p>
+                        <p class="mb-0">Huesos saltados para ganar</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center mt-4 mb-0">
+                Se juega mejor desde una computadora, con teclado.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="pie text-center py-4">
+        <p class="mb-0">Celina Quattrocchio y Ángeles Pereyra · Comisión 1 · 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

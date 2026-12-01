@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La huida del laberinto · Inicio</title>
+    <meta name="description" content="Videojuego 2D inspirado en La casa de Asterión, de Jorge Luis Borges. Sos Teseo y tenés que escapar del Minotauro.">
+
+    <!-- Tipografías: IM Fell English (títulos), EB Garamond (textos) y Press Start 2P (detalles de videojuego) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=IM+Fell+English:ital@0;1&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <!-- Framework: Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-md sticky-top barra">
+        <div class="container">
+            <a class="navbar-brand pixel" href="index.html">La huida del laberinto</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="proceso.html">Proceso y equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="jugar.html">Jugar</a></li>
+                    <li class="nav-item"><button id="btn-antorcha" type="button" class="btn btn-sm btn-outline-warning">Apagar antorcha</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero text-center">
+        <div class="container">
+            <p class="pixel etiqueta">Videojuego 2D · p5.js</p>
+            <h1>La huida del laberinto</h1>
+            <p class="lead mx-auto texto-angosto">
+                Sos Teseo. El Minotauro viene detrás tuyo, despacio pero sin parar.
+                Saltá los huesos del suelo y encontrá la salida.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                <a class="btn btn-antorcha btn-lg" href="jugar.html">Jugar ahora</a>
+                <a class="btn btn-outline-light btn-lg" href="proceso.html">Cómo lo hicimos</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <section class="mb-5" id="tematica">
+            <h2 class="mb-4">La temática</h2>
+            <div class="row g-4">
+                <div class="col-md-7">
+                    <p>
+                        El juego parte de <em>La casa de Asterión</em>, el cuento de Jorge Luis Borges
+                        publicado en <em>El Aleph</em> (1949). Lo cuenta el propio Minotauro: vive solo
+                        en una casa con puertas y galerías que parecen no tener fin, y espera a alguien
+                        que venga a liberarlo.
+                    </p>
+                    <p>
+                        Nosotras tomamos el otro lado del mito. Acá el protagonista es <strong>Teseo</strong>,
+                        que corre por los pasillos del laberinto mientras la criatura lo persigue.
+                        Hay huesos en el piso, poco tiempo y un solo error posible.
+                    </p>
+                </div>
+                <div class="col-md-5">
+                    <div class="tarjeta-piedra p-4 h-100">
+                        <h3 class="h4">Cómo se juega</h3>
+                        <ul class="lista-reglas list-unstyled mb-0">
+                            <li><kbd>→</kbd> avanzás por el laberinto</li>
+                            <li><kbd>Enter</kbd> saltás los huesos</li>
+                            <li>Saltá <strong>15 huesos</strong> y ganás</li>
+                            <li>Si tocás uno, perdés</li>
+                            <li><kbd>R</kbd> volvés a jugar</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="estetica">
+            <h2 class="mb-4">La estética</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="tarjeta-piedra p-4 h-100">
+                        <h3 class="h4">Piedra y oscuridad</h3>
+                        <p class="mb-0">Colores oscuros y aire de calabozo antiguo, como los pasillos del laberinto.</p>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="tarjeta-piedra p-4 h-100">
+                        <h3 class="h4">Letra pixelada</h3>
+                        <p class="mb-0">Tipografía de videojuego clásico para los créditos, las instrucciones y los detalles.</p>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="tarjeta-piedra p-4 h-100">
+                        <h3 class="h4">La antorcha</h3>
+                        <p class="mb-0">En este sitio la luz sigue a tu cursor. Si no te gusta, apagala desde el menú.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie text-center py-4">
+        <p class="mb-0">Celina Quattrocchio y Ángeles Pereyra · Comisión 1 · 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
